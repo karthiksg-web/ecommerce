@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist — FashionHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">👗 FashionHub</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <div id="navAuth"></div>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>❤️ My <span>Wishlist</span></h2>
+        <p>Products you've saved for later</p>
+    </div>
+
+    <!-- Wishlist grid is rendered by JS into this container -->
+    <div id="wishlistItems" style="max-width:1200px;margin:0 auto;padding:0 20px;"></div>
+
+    <footer>
+        <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

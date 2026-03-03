@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Fashion — FashionHub</title>
+    <meta name="description"
+        content="Shop the best men's clothing — T-shirts, Jeans, Jackets, Watches, Shoes and more.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">👗 FashionHub</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <div id="navAuth"></div>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>👔 Men's <span>Collection</span></h2>
+        <p>Premium styles crafted for the modern man</p>
+    </div>
+
+    <div class="page-search">
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Search men's products…">
+            <button>🔍</button>
+        </div>
+    </div>
+
+    <div id="authNotice" class="auth-notice"></div>
+
+    <div class="products" id="productGrid">
+
+        <div class="product-card-wrap" data-name="Men Premium T-Shirt">
+            <div class="card">
+                <div class="card-img">
+                    👕
+                    <div class="card-badge">Bestseller</div>
+                    <button class="btn-wish" data-wishlist="m1"
+                        onclick="toggleWishlist('m1','Men Premium T-Shirt',499,'👕')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Men Premium T-Shirt</h3>
+                    <p class="desc">100% cotton, breathable fabric. Perfect for everyday wear.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹499</span><span class="old-price">₹799</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m1','Men Premium T-Shirt',499,'👕')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Slim Fit Jeans">
+            <div class="card">
+                <div class="card-img">
+                    👖
+                    <div class="card-badge">New</div>
+                    <button class="btn-wish" data-wishlist="m2"
+                        onclick="toggleWishlist('m2','Slim Fit Jeans',1299,'👖')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Slim Fit Jeans</h3>
+                    <p class="desc">Stretchable denim for all-day comfort. Available in 3 shades.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,299</span><span class="old-price">₹1,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m2','Slim Fit Jeans',1299,'👖')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Leather Biker Jacket">
+            <div class="card">
+                <div class="card-img">
+                    🧥
+                    <div class="card-badge">Premium</div>
+                    <button class="btn-wish" data-wishlist="m3"
+                        onclick="toggleWishlist('m3','Leather Biker Jacket',3499,'🧥')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Leather Biker Jacket</h3>
+                    <p class="desc">Genuine PU leather. Sleek, durable and timeless style.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹3,499</span><span class="old-price">₹5,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m3','Leather Biker Jacket',3499,'🧥')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Luxury Chronograph Watch">
+            <div class="card">
+                <div class="card-img">
+                    ⌚
+                    <div class="card-badge">Hot</div>
+                    <button class="btn-wish" data-wishlist="m4"
+                        onclick="toggleWishlist('m4','Luxury Chronograph Watch',2999,'⌚')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Luxury Chronograph Watch</h3>
+                    <p class="desc">Stainless steel case, sapphire glass. Makes a statement.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹2,999</span><span class="old-price">₹4,999</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m4','Luxury Chronograph Watch',2999,'⌚')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Sports Running Shoes">
+            <div class="card">
+                <div class="card-img">
+                    👟
+                    <button class="btn-wish" data-wishlist="m5"
+                        onclick="toggleWishlist('m5','Sports Running Shoes',1799,'👟')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Sports Running Shoes</h3>
+                    <p class="desc">Lightweight EVA sole, breathable mesh upper. Run faster.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,799</span><span class="old-price">₹2,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m5','Sports Running Shoes',1799,'👟')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Snapback Cap">
+            <div class="card">
+                <div class="card-img">
+                    🧢
+                    <div class="card-badge">Sale</div>
+                    <button class="btn-wish" data-wishlist="m6"
+                        onclick="toggleWishlist('m6','Snapback Cap',349,'🧢')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Snapback Cap</h3>
+                    <p class="desc">Adjustable fit, embroidered logo. Urban street style.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹349</span><span class="old-price">₹599</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m6','Snapback Cap',349,'🧢')">🛒 Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Formal Oxford Shoes">
+            <div class="card">
+                <div class="card-img">
+                    👞
+                    <div class="card-badge">Premium</div>
+                    <button class="btn-wish" data-wishlist="m7"
+                        onclick="toggleWishlist('m7','Formal Oxford Shoes',2499,'👞')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Formal Oxford Shoes</h3>
+                    <p class="desc">Genuine leather upper, rubber sole. Office or events ready.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹2,499</span><span class="old-price">₹3,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m7','Formal Oxford Shoes',2499,'👞')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Linen Kurta">
+            <div class="card">
+                <div class="card-img">
+                    🛍️
+                    <div class="card-badge">Ethnic</div>
+                    <button class="btn-wish" data-wishlist="m8"
+                        onclick="toggleWishlist('m8','Linen Kurta',799,'🛍️')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Linen Kurta</h3>
+                    <p class="desc">Breathable linen fabric. Perfect for festive & casual occasions.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹799</span><span class="old-price">₹1,299</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('m8','Linen Kurta',799,'🛍️')">🛒 Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">😕 No products match your search.</div>
+    </div>
+
+    <footer>
+        <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

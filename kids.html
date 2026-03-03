@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids' Fashion — FashionHub</title>
+    <meta name="description" content="Adorable kids' clothing — T-shirts, Shoes, Caps, Bags and fun accessories.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">👗 FashionHub</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <div id="navAuth"></div>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>🧒 Kids' <span>Collection</span></h2>
+        <p>Fun, colorful and comfortable clothing your kids will love</p>
+    </div>
+
+    <div class="page-search">
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Search kids' products…">
+            <button>🔍</button>
+        </div>
+    </div>
+
+    <div id="authNotice" class="auth-notice"></div>
+
+    <div class="products" id="productGrid">
+
+        <div class="product-card-wrap" data-name="Kids Cartoon T-Shirt">
+            <div class="card">
+                <div class="card-img">
+                    🎨
+                    <div class="card-badge">Fun</div>
+                    <button class="btn-wish" data-wishlist="k1"
+                        onclick="toggleWishlist('k1','Kids Cartoon T-Shirt',299,'🎨')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids Cartoon T-Shirt</h3>
+                    <p class="desc">Soft cotton with fun cartoon print. Kids absolutely love these!</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹299</span><span class="old-price">₹499</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k1','Kids Cartoon T-Shirt',299,'🎨')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids Cargo Shorts">
+            <div class="card">
+                <div class="card-img">
+                    🩳
+                    <div class="card-badge">New</div>
+                    <button class="btn-wish" data-wishlist="k2"
+                        onclick="toggleWishlist('k2','Kids Cargo Shorts',399,'🩳')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids Cargo Shorts</h3>
+                    <p class="desc">Durable fabric with multiple pockets. Great for active play.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹399</span><span class="old-price">₹699</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k2','Kids Cargo Shorts',399,'🩳')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids LED Shoes">
+            <div class="card">
+                <div class="card-img">
+                    ✨
+                    <div class="card-badge">Bestseller</div>
+                    <button class="btn-wish" data-wishlist="k3"
+                        onclick="toggleWishlist('k3','Kids LED Shoes',899,'✨')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids LED Light Shoes</h3>
+                    <p class="desc">Colorful LED lights that flash as they walk. Kids' all-time fav!</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹899</span><span class="old-price">₹1,499</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k3','Kids LED Shoes',899,'✨')">🛒 Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids Printed Cap">
+            <div class="card">
+                <div class="card-img">
+                    🎩
+                    <div class="card-badge">Cute</div>
+                    <button class="btn-wish" data-wishlist="k4"
+                        onclick="toggleWishlist('k4','Kids Printed Cap',199,'🎩')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids Printed Cap</h3>
+                    <p class="desc">Adjustable strap, UV-protective fabric. Style & sun safety.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹199</span><span class="old-price">₹349</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k4','Kids Printed Cap',199,'🎩')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids Dinosaur Backpack">
+            <div class="card">
+                <div class="card-img">
+                    🦕
+                    <div class="card-badge">Trending</div>
+                    <button class="btn-wish" data-wishlist="k5"
+                        onclick="toggleWishlist('k5','Kids Dinosaur Backpack',699,'🦕')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Dinosaur Backpack</h3>
+                    <p class="desc">Lightweight, padded straps, 15L capacity. School-ready & fun.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹699</span><span class="old-price">₹1,099</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k5','Kids Dinosaur Backpack',699,'🦕')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Building Blocks Toy Set">
+            <div class="card">
+                <div class="card-img">
+                    🧩
+                    <div class="card-badge">Educational</div>
+                    <button class="btn-wish" data-wishlist="k6"
+                        onclick="toggleWishlist('k6','Building Blocks Toy Set',549,'🧩')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Building Blocks Set</h3>
+                    <p class="desc">200-piece colourful blocks. Boosts creativity & motor skills.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹549</span><span class="old-price">₹899</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k6','Building Blocks Toy Set',549,'🧩')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids Winter Hoodie">
+            <div class="card">
+                <div class="card-img">
+                    🧸
+                    <div class="card-badge">Warm</div>
+                    <button class="btn-wish" data-wishlist="k7"
+                        onclick="toggleWishlist('k7','Kids Winter Hoodie',899,'🧸')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids Winter Hoodie</h3>
+                    <p class="desc">Fleece lining, kangaroo pocket. Super cozy for cold days.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹899</span><span class="old-price">₹1,399</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k7','Kids Winter Hoodie',899,'🧸')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Kids Sunglasses">
+            <div class="card">
+                <div class="card-img">
+                    🕶️
+                    <div class="card-badge">Sale</div>
+                    <button class="btn-wish" data-wishlist="k8"
+                        onclick="toggleWishlist('k8','Kids Sunglasses',249,'🕶️')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Kids Sunglasses</h3>
+                    <p class="desc">Flexible frame, UV protection lenses. Tiny but mighty style.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹249</span><span class="old-price">₹449</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('k8','Kids Sunglasses',249,'🕶️')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">😕 No products match your search.</div>
+    </div>
+
+    <footer>
+        <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

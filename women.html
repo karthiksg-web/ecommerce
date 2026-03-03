@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Fashion — FashionHub</title>
+    <meta name="description" content="Shop the best women's clothing — Dresses, Kurtis, Handbags, Heels and more.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">👗 FashionHub</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <div id="navAuth"></div>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>👗 Women's <span>Collection</span></h2>
+        <p>Elegant styles for every mood and occasion</p>
+    </div>
+
+    <div class="page-search">
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Search women's products…">
+            <button>🔍</button>
+        </div>
+    </div>
+
+    <div id="authNotice" class="auth-notice"></div>
+
+    <div class="products" id="productGrid">
+
+        <div class="product-card-wrap" data-name="Floral Maxi Dress">
+            <div class="card">
+                <div class="card-img">
+                    🌸
+                    <div class="card-badge">Trending</div>
+                    <button class="btn-wish" data-wishlist="w1"
+                        onclick="toggleWishlist('w1','Floral Maxi Dress',1199,'🌸')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Floral Maxi Dress</h3>
+                    <p class="desc">Flowy chiffon fabric with vibrant floral print. Perfect for summer.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,199</span><span class="old-price">₹1,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w1','Floral Maxi Dress',1199,'🌸')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Women Cotton Kurti">
+            <div class="card">
+                <div class="card-img">
+                    👘
+                    <div class="card-badge">Bestseller</div>
+                    <button class="btn-wish" data-wishlist="w2"
+                        onclick="toggleWishlist('w2','Women Cotton Kurti',699,'👘')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Women Cotton Kurti</h3>
+                    <p class="desc">Soft cotton with block print design. Casual & ethnic fusion.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹699</span><span class="old-price">₹1,199</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w2','Women Cotton Kurti',699,'👘')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Designer Handbag">
+            <div class="card">
+                <div class="card-img">
+                    👜
+                    <div class="card-badge">Premium</div>
+                    <button class="btn-wish" data-wishlist="w3"
+                        onclick="toggleWishlist('w3','Designer Handbag',2499,'👜')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Designer Handbag</h3>
+                    <p class="desc">Faux leather structured bag with gold-tone hardware. Chic everyday carry.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹2,499</span><span class="old-price">₹3,999</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w3','Designer Handbag',2499,'👜')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Diamond Studs Earrings">
+            <div class="card">
+                <div class="card-img">
+                    💎
+                    <div class="card-badge">Hot</div>
+                    <button class="btn-wish" data-wishlist="w4"
+                        onclick="toggleWishlist('w4','Diamond Studs Earrings',999,'💎')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Diamond Studs Earrings</h3>
+                    <p class="desc">Sterling silver with CZ stones. Elegant for everyday & occasions.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹999</span><span class="old-price">₹1,799</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w4','Diamond Studs Earrings',999,'💎')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Stiletto Heels">
+            <div class="card">
+                <div class="card-img">
+                    👠
+                    <div class="card-badge">New</div>
+                    <button class="btn-wish" data-wishlist="w5"
+                        onclick="toggleWishlist('w5','Stiletto Heels',1599,'👠')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Stiletto Heels</h3>
+                    <p class="desc">3-inch block heel, cushioned footbed. Walk in style & comfort.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,599</span><span class="old-price">₹2,499</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w5','Stiletto Heels',1599,'👠')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Trendy Sunglasses">
+            <div class="card">
+                <div class="card-img">
+                    🕶️
+                    <div class="card-badge">Sale</div>
+                    <button class="btn-wish" data-wishlist="w6"
+                        onclick="toggleWishlist('w6','Trendy Sunglasses',549,'🕶️')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Trendy Sunglasses</h3>
+                    <p class="desc">UV400 protection, lightweight frame. Summer essential.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹549</span><span class="old-price">₹999</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w6','Trendy Sunglasses',549,'🕶️')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Women Analog Watch">
+            <div class="card">
+                <div class="card-img">
+                    ⌚
+                    <div class="card-badge">Premium</div>
+                    <button class="btn-wish" data-wishlist="w7"
+                        onclick="toggleWishlist('w7','Women Analog Watch',1999,'⌚')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Women Analog Watch</h3>
+                    <p class="desc">Rose-gold case, mesh bracelet. Minimalist & feminine design.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,999</span><span class="old-price">₹3,299</span></span>
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w7','Women Analog Watch',1999,'⌚')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card-wrap" data-name="Casual Sneakers">
+            <div class="card">
+                <div class="card-img">
+                    👟
+                    <button class="btn-wish" data-wishlist="w8"
+                        onclick="toggleWishlist('w8','Casual Sneakers',1299,'👟')">🤍</button>
+                </div>
+                <div class="card-body">
+                    <h3>Casual Sneakers</h3>
+                    <p class="desc">Canvas upper, rubber sole. Comfy daily wear in pastel shades.</p>
+                    <div class="card-footer">
+                        <span><span class="price">₹1,299</span><span class="old-price">₹1,999</span></span>
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <button class="btn-cart" onclick="addToCart('w8','Casual Sneakers',1299,'👟')">🛒 Add to
+                        Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">😕 No products match your search.</div>
+    </div>
+
+    <footer>
+        <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

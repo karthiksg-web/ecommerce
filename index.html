@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Fashion Store — Best Clothing for Men, Women & Kids</title>
+  <meta name="description" content="Shop the best fashion for Men, Women & Kids at My Fashion Store. Premium quality at unbeatable prices.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="brand">👗 FashionHub</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="men.html">Men</a>
+    <a href="women.html">Women</a>
+    <a href="kids.html">Kids</a>
+    <div id="navAuth"></div>
+    <button id="themeToggle" onclick="toggleDarkMode()" title="Toggle theme">🌙</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">🔥 New Season Collection 2026</div>
+  <h1>Style That <span>Speaks</span> For You</h1>
+  <p>Discover premium fashion for the whole family. Curated collections, unbeatable prices, delivered to your door.</p>
+
+  <div class="search-wrap">
+    <input type="text" placeholder="Search for products, brands…" oninput="heroSearch(this.value)">
+    <button onclick="heroSearch()">🔍 Search</button>
+  </div>
+
+  <div class="hero-btns">
+    <a href="men.html" class="btn btn-primary">Shop Now →</a>
+    <a href="wishlist.html" class="btn btn-outline">❤️ My Wishlist</a>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<div class="section-header">
+  <h2>Shop by <span>Category</span></h2>
+  <p>Hand-picked collections for everyone in the family</p>
+</div>
+
+<div class="categories">
+  <a href="men.html" class="cat-card">
+    <div class="cat-icon">👔</div>
+    <h3>Men's Fashion</h3>
+    <p>T-shirts, Jeans, Jackets, Watches & more. Look sharp every day.</p>
+    <div class="cat-arrow">Explore →</div>
+  </a>
+  <a href="women.html" class="cat-card">
+    <div class="cat-icon">👗</div>
+    <h3>Women's Fashion</h3>
+    <p>Dresses, Kurtis, Handbags, Heels & more. Define your style.</p>
+    <div class="cat-arrow">Explore →</div>
+  </a>
+  <a href="kids.html" class="cat-card">
+    <div class="cat-icon">🧒</div>
+    <h3>Kids' Fashion</h3>
+    <p>Comfortable, colorful & fun outfits your little ones will love.</p>
+    <div class="cat-arrow">Explore →</div>
+  </a>
+</div>
+
+<!-- WHY US -->
+<div class="section-header">
+  <h2>Why Choose <span>FashionHub?</span></h2>
+  <p>We're committed to making your shopping experience exceptional</p>
+</div>
+<div class="categories" style="grid-template-columns: repeat(auto-fit, minmax(200px,1fr));">
+  <div class="cat-card" style="cursor:default;">
+    <div class="cat-icon">🚀</div>
+    <h3>Fast Delivery</h3>
+    <p>Get your orders delivered within 3-5 business days across India.</p>
+  </div>
+  <div class="cat-card" style="cursor:default;">
+    <div class="cat-icon">✅</div>
+    <h3>Genuine Quality</h3>
+    <p>Every product is quality-checked before it reaches your doorstep.</p>
+  </div>
+  <div class="cat-card" style="cursor:default;">
+    <div class="cat-icon">🔒</div>
+    <h3>Secure Payment</h3>
+    <p>100% secure checkout. We never store your payment details.</p>
+  </div>
+  <div class="cat-card" style="cursor:default;">
+    <div class="cat-icon">↩️</div>
+    <h3>Easy Returns</h3>
+    <p>30-day hassle-free returns. No questions asked.</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India · All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  function heroSearch(q) {
+    if (q && q.trim()) {
+      window.location.href = 'men.html?search=' + encodeURIComponent(q.trim());
+    }
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart — FashionHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="brand">👗 FashionHub</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <div id="navAuth"></div>
+            <button id="themeToggle" onclick="toggleDarkMode()">🌙</button>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>🛒 My <span>Cart</span></h2>
+        <p>Review your items before checkout</p>
+    </div>
+
+    <div class="cart-layout">
+        <!-- Cart Items (rendered by JS) -->
+        <div>
+            <div id="cartItems"></div>
+        </div>
+
+        <!-- Order Summary (rendered by JS) -->
+        <div class="cart-summary-box" id="cartSummary" style="display:none;"></div>
+    </div>
+
+    <footer>
+        <p>© 2026 <span>FashionHub</span> · Made with ❤️ in India</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
